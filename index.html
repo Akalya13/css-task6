@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sticky header</title>
+    <style>
+            .sheader {
+            position: sticky;
+            top: 0;
+            background-color: darkblue;
+            color: white;
+            padding: 10px;
+            font-size: 20px;
+            box-shadow: 0 2px 5px darkred;
+            z-index: 1000;
+            width: 100%;
+            font-family: Arial, Helvetica, sans-serif;
+            }
+        body {
+            height: 2000px;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="sheader">Sticky header</div>
+    <p>scrolling down to header see on top</p>
+</body>
+</html>
